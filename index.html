@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+   <meta name="description" content="This is a cake bakery website showcasing delicious cakes and desserts." />
+  <meta name="author" content="Sakshi Walukar" />
+  <meta name="keywords" content="cake, bakery, dessert, online cake shop, birthday cakes" />
+  <title>Cake Bliss Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+   <link rel="icon" href="./favicon-32x32.png" type="image/icon" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">🍰 Cake Bliss</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="signin.html">Sign In</a></li>
+         <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="hero" id="home">
+    <h1>Welcome to Cake Bliss</h1>
+    <p>Delicious Homemade Cakes for Every Occasion</p>
+    <a href="#menu" class="btn">Explore Menu</a>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>We bake fresh, custom cakes daily with love and the finest ingredients. Whether it's a birthday, wedding, or just because — we’ve got the perfect cake for you.</p>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2>Our Cakes</h2>
+    <div class="cake-grid">
+      <div class="cake-item">
+        <span class="badge">Best Seller</span>
+        <img src="./chocolate-cakes.jpg" alt="Chocolate Cake">
+        <h3>Chocolate Cake</h3>
+        <p>Rich, moist, and decadent</p>
+      </div>
+      <div class="cake-item">
+        <img src="./vanillacake.jpg" alt="Vanilla Cake">
+        <h3>Vanilla Dream</h3>
+        <p>Classic vanilla with creamy frosting</p>
+      </div>
+      <div class="cake-item">
+        <img src="./strawberry bliss.webp" alt="Strawberry Cake">
+        <h3>Strawberry Bliss</h3>
+        <p>Fresh strawberries and whipped cream</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="order-form" id="order">
+    <h2>Place a Custom Cake Order</h2>
+   <form action="mailto:walukarsakshi@gmail.com" method="POST" enctype="text/plain">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+
+      <label>Select Cake Size:</label>
+      <select required>
+        <option value="">--Select Size--</option>
+        <option>Half Kg</option>
+        <option>1 Kg</option>
+        <option>2 Kg</option>
+      </select>
+
+      <label>Select Flavor:</label>
+      <select required>
+        <option value="">--Select Flavor--</option>
+        <option>Chocolate</option>
+        <option>Vanilla</option>
+        <option>Strawberry</option>
+      </select>
+
+      <textarea placeholder="Any special instructions?" rows="4"></textarea>
+      <button type="submit">Place Order</button>
+    </form>
+  </section>
+
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial">
+      <p>"Absolutely delicious! The best chocolate cake I've ever had."</p>
+      <h4>– Shivani Londhe</h4>
+    </div>
+    <div class="testimonial">
+      <p>"Ordered a custom vanilla cake for my mom's birthday – beautiful and tasty!"</p>
+      <h4>– Pratik Patil</h4>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form action="mailto:walukarsakshi@gmail.com" method="POST" enctype="text/plain">
+      <input type="text" name="Name" placeholder="Your Name" required />
+      <input type="email" name="Email" placeholder="Your Email" required />
+      <textarea name="Message" placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+
+  <footer>
+    <p>&copy; 2025 Cake Bliss. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
